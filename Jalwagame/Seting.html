@@ -1,0 +1,137 @@
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1" name="viewport" />
+    <title>Settings Center</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"
+      rel="stylesheet"
+    />
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap");
+      body {
+        font-family: "Inter", sans-serif;
+      }
+      .hh {
+        height: 100vh;
+      }
+    </style>
+  </head>
+  <body class="bg-[#fff] text-white min-h-screen">
+    <div class="bg-[#0a0a2a] max-w-md mx-auto hh w-full px-4 pt-6">
+      <!-- Header -->
+      <header class="flex items-center text-white text-lg font-semibold mb-6">
+        <button aria-label="Back" class="mr-auto">
+          <i
+            class="fas fa-arrow-left text-white text-xl"
+            onclick="window.location.href='account.html'"
+          >
+          </i>
+        </button>
+        <h1 class="mx-auto">Settings Center</h1>
+        <div class="w-6"></div>
+      </header>
+      <!-- User Info Card -->
+      <section
+        aria-label="User information"
+        class="bg-[#041B57] rounded-xl p-5 mb-8 space-y-6 max-w-md"
+      >
+        <div class="flex items-center justify-between">
+          <img
+            alt="Portrait of a young woman with dark hair and light makeup, looking slightly to the side"
+            class="w-20 h-20 rounded-full object-cover"
+            height="80"
+            src="https://storage.googleapis.com/a1aa/image/485e1ac7-b735-424d-4144-a09d16be08c8.jpg"
+            width="80"
+          />
+          <button
+            aria-label="Change avatar"
+            class="text-[#7B8AC7] text-sm flex items-center space-x-1"
+          >
+            <span> Change avatar </span>
+            <i class="fas fa-chevron-right"> </i>
+          </button>
+        </div>
+        <div class="flex items-center justify-between">
+          <span class="text-[#7B8AC7] text-base"> Nickname </span>
+          <button
+            aria-label="Edit nickname"
+            class="text-white font-semibold text-base flex items-center space-x-1"
+          >
+            <span> SONIYA </span>
+            <i class="fas fa-chevron-right"> </i>
+          </button>
+        </div>
+        <div class="flex items-center justify-between">
+          <span class="text-[#7B8AC7] text-base"> UID </span>
+          <div class="flex items-center space-x-2">
+            <span class="text-white font-semibold text-base"> 26434 </span>
+            <button aria-label="Copy UID" class="text-[#00BFA6] text-lg">
+              <i class="far fa-copy"> </i>
+            </button>
+          </div>
+        </div>
+      </section>
+      <!-- Security Information Title -->
+      <h2 class="text-white font-bold text-lg mb-4 flex items-center space-x-2">
+        <span class="w-1.5 h-8 bg-[#00BFA6] rounded"> </span>
+        <span> Security information </span>
+      </h2>
+      <!-- Security Info Items -->
+      <section class="space-y-4 max-w-md">
+        <!-- Login password -->
+        <button
+          aria-label="Login password"
+          class="w-full bg-[#041B57] rounded-xl p-4 flex items-center space-x-4"
+        >
+          <div
+            aria-hidden="true"
+            class="w-12 h-12 rounded-lg flex items-center justify-center bg-gradient-to-b from-[#004D4D] to-[#007F7F]"
+          >
+            <i class="fas fa-lock text-[#00BFA6] text-xl"> </i>
+          </div>
+          <span class="flex-1 text-white text-base text-left">
+            Login password
+          </span>
+          <span class="text-[#7B8AC7] text-base mr-2"> Edit </span>
+          <i class="fas fa-chevron-right text-[#7B8AC7]"> </i>
+        </button>
+        <!-- Bind mailbox -->
+        <button
+          aria-label="Bind mailbox"
+          class="w-full bg-[#041B57] rounded-xl p-4 flex items-center space-x-4"
+        >
+          <div
+            aria-hidden="true"
+            class="w-12 h-12 rounded-lg flex items-center justify-center bg-gradient-to-b from-[#004D4D] to-[#007F7F]"
+          >
+            <i class="fas fa-envelope text-[#00BFA6] text-xl"> </i>
+          </div>
+          <span class="flex-1 text-white text-base text-left">
+            Bind mailbox
+          </span>
+          <span class="text-[#7B8AC7] text-base mr-2"> to bind </span>
+          <i class="fas fa-chevron-right text-[#7B8AC7]"> </i>
+        </button>
+        <!-- Updated version -->
+        <button
+          aria-label="Updated version"
+          class="w-full bg-[#041B57] rounded-xl p-4 flex items-center space-x-4"
+        >
+          <div
+            aria-hidden="true"
+            class="w-12 h-12 rounded-lg flex items-center justify-center bg-gradient-to-b from-[#004D4D] to-[#007F7F]"
+          >
+            <i class="fas fa-info-circle text-[#00BFA6] text-xl"> </i>
+          </div>
+          <span class="flex-1 text-white text-base text-left">
+            Updated version
+          </span>
+          <span class="text-[#7B8AC7] text-base mr-2"> 1.0.9 </span>
+          <i class="fas fa-chevron-right text-[#7B8AC7]"> </i>
+        </button>
+      </section>
+    </div>
+  </body>
+</html>

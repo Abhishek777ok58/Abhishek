@@ -1,0 +1,57 @@
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>
+   Transaction History
+  </title>
+  <script src="https://cdn.tailwindcss.com">
+  </script>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" rel="stylesheet"/>
+  <style>
+   @import url('https://fonts.googleapis.com/css2?family=Inter:wght@600&display=swap');
+    body {
+      font-family: 'Inter', sans-serif;
+      
+    }
+    .hh{
+          height: 100vh;
+    }
+  </style>
+ </head>
+ <body class="bg-[#fff] min-h-screen flex flex-col">
+    <div class="bg-[#0a0a2a] max-w-md mx-auto hh w-full">
+  <header class="flex items-center px-4 pt-6 pb-4">
+   <button aria-label="Back" class="text-white text-2xl">
+    <i class="fas fa-arrow-left" onclick="window.location.href='account.html'">
+    </i>
+   </button>
+   <h1 class="flex-1 text-center text-white text-xl font-semibold leading-6 tracking-tight">
+    Transaction history
+   </h1>
+   <div class="w-8">
+   </div>
+  </header>
+  <main class="px-4 space-y-4">
+   <div class="flex gap-4">
+    <button class="flex-1 bg-[#0E1A44] rounded-lg py-3 px-4 text-[#5A6B9D] text-lg font-semibold flex items-center justify-between" type="button">
+     All
+     <i class="fas fa-chevron-down text-[#5A6B9D]">
+     </i>
+    </button>
+    <button class="flex-1 bg-[#0E1A44] rounded-lg py-3 px-4 text-[#5A6B9D] text-lg font-semibold flex items-center justify-between" type="button">
+     Choose a date
+     <i class="fas fa-chevron-down text-[#5A6B9D]">
+     </i>
+    </button>
+   </div>
+   <div class="mt-20 flex flex-col items-center">
+    
+    <p class="mt-6 text-[#5A6B9D] text-lg font-semibold">
+     No data
+    </p>
+   </div>
+  </main>
+  </div>
+ </body>
+</html>

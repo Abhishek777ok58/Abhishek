@@ -1,0 +1,375 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1" name="viewport" />
+  <title>Deposit</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"
+    rel="stylesheet"
+  />
+  <style>
+    @import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap");
+    body {
+      font-family: "Inter", sans-serif;
+    }
+    /* Custom CSS for Select Channel buttons */
+    .select-channel-btn {
+      @apply rounded-lg p-3 text-sm font-semibold text-left;
+      background-color: #1e2149;
+      color: #4b4f6b;
+    }
+    .select-channel-btn.active {
+      background: linear-gradient(to bottom right, #7cf2c7, #3ac3b1);
+      color: #0a0a2a;
+    }
+   
+  </style>
+</head>
+<body class="bg-[#fff] text-white min-h-screen flex flex-col">
+    <div class="bg-[#0a0a2a] max-w-md mx-auto hh w-full">
+  <div
+    class="flex items-center justify-between px-4 py-3 border-b border-[#1E2149]"
+  >
+    <button aria-label="Back" class="text-white text-xl">
+      <i class="fas fa-chevron-left" onclick="window.location.href='account.html'"></i>
+    </button>
+    <h1 class="text-lg font-semibold">Deposit</h1>
+    <button class="text-sm text-white/80">Deposit history</button>
+  </div>
+  <main class="flex-grow overflow-y-auto px-4 pb-24">
+    <section
+      class="mt-4 rounded-xl bg-gradient-to-br from-[#7CF2C7] to-[#3AC3B1] relative p-5"
+      
+    >
+      <div class="flex justify-between items-center mb-1">
+        <div class="flex items-center gap-1 text-sm font-medium text-[#0B1033]">
+          <img
+            alt="Money bag emoji icon"
+            class="w-5 h-5"
+            height="20"
+            src="deposit/balance-b2c8faab.webp"
+            width="20"
+          />
+          Balance
+        </div>
+        <button aria-label="Refresh balance" class="text-[#0B1033] text-lg">
+          <i class="fas fa-sync-alt"></i>
+        </button>
+      </div>
+      <div
+        class="text-[#0B1033] font-extrabold text-2xl mb-6 flex items-center gap-1"
+      >
+        ₹0.26
+      </div>
+      <div class="flex justify-between items-center">
+        <img
+          alt="Credit card chip icon"
+          class="w-10 h-10 rounded-sm"
+          height="30"
+          src="deposit/sim.png"
+          width="40"
+        />
+        <div class="text-[#0B1033] font-mono text-xl tracking-widest select-none">
+          ****    ****
+        </div>
+      </div>
+    </section>
+    <section class="mt-5 grid grid-cols-3 gap-3">
+      <button
+        class="bg-gradient-to-br from-[#7CF2C7] to-[#3AC3B1] rounded-lg flex flex-col items-center justify-center py-3 text-xs font-semibold text-[#0B1033]"
+        type="button"
+      >
+        <img
+          alt="Innate UPI-QR code black and white icon"
+          class="mb-1 w-10 h-10"
+          height="40"
+          src="deposit/pay.png"
+          width="40"
+        />
+        Innate UPI-QR
+      </button>
+      <button
+        class="bg-[#0B1033] rounded-lg flex flex-col items-center justify-center py-3 text-xs font-semibold text-white"
+        type="button"
+      >
+        <img
+          alt="PAYTM logo black and white circular icon"
+          class="mb-1 w-10 h-10"
+          height="40"
+          src="deposit/paytm.png"
+          width="40"
+        />
+        PAYTM
+      </button>
+      <button
+        class="bg-[#0B1033] rounded-lg flex flex-col items-center justify-center py-3 text-xs font-semibold text-white"
+        type="button"
+      >
+        <img
+          alt="Expert UPI-QR code black and white icon"
+          class="mb-1 w-10 h-10"
+          height="40"
+          src="deposit/extra.png"
+          width="40"
+        />
+        Expert UPI-QR
+      </button>
+      <button
+        class="bg-[#0B1033] rounded-lg flex flex-col items-center justify-center py-3 text-xs font-semibold text-white"
+        type="button"
+      >
+        <img
+          alt="USDT logo white on green circular background"
+          class="mb-1 w-10 h-10 rounded-full"
+          height="40"
+          src="deposit/usdt.png"
+          width="40"
+        />
+        USDT
+      </button>
+      <button
+        class="bg-[#0B1033] rounded-lg flex flex-col items-center justify-center py-3 text-xs font-semibold text-white"
+        type="button"
+      >
+        <img
+          alt="ARPay yellow logo on dark blue square background"
+          class="mb-1 w-10 h-10"
+          height="40"
+          src="deposit/Ar.png"
+          width="40"
+        />
+        ARPay
+      </button>
+    </section>
+    <section
+      aria-label="Select channel"
+      class="mt-6 bg-[#0B1033] rounded-xl p-4 max-w-full"
+    >
+      <div
+        class="flex items-center gap-2 mb-3 font-semibold text-white text-sm"
+      >
+        <i class="fas fa-pen-nib text-[#3AC3B1]"></i>
+        Select channel
+      </div>
+      <div class="grid grid-cols-2 gap-3">
+        <button
+          class="select-channel-btn active"
+          type="button"
+          aria-pressed="true"
+        >
+          WPay-QR
+          <br />
+          <span class="font-normal">Balance:100 - 50K</span>
+        </button>
+        <button class="select-channel-btn" type="button">
+          RUJIA-QR
+          <br />
+          <span class="font-normal">Balance:200 - 50K</span>
+        </button>
+        <button class="select-channel-btn" type="button">
+          WePay-QR
+          <br />
+          <span class="font-normal">Balance:100 - 10K</span>
+        </button>
+        <button class="select-channel-btn" type="button">
+          7DAY-QR
+          <br />
+          <span class="font-normal">Balance:200 - 50K</span>
+        </button>
+        <button class="select-channel-btn" type="button">
+          GaayPay-QR
+          <br />
+          <span class="font-normal">Balance:100 - 50K</span>
+        </button>
+        <button class="select-channel-btn" type="button">
+          Ceco-QR
+          <br />
+          <span class="font-normal">Balance:200 - 50K</span>
+        </button>
+        <button class="select-channel-btn" type="button">
+          NinePay-QR
+          <br />
+          <span class="font-normal">Balance:300 - 50K</span>
+        </button>
+        <button class="select-channel-btn" type="button">
+          YayaPay-QR
+          <br />
+          <span class="font-normal">Balance:100 - 50K</span>
+        </button>
+        <button class="select-channel-btn" type="button">
+          Cloudspay-QR
+          <br />
+          <span class="font-normal">Balance:100 - 50K</span>
+        </button>
+        <button class="select-channel-btn" type="button">
+          Super-QR
+          <br />
+          <span class="font-normal">Balance:100 - 50K</span>
+        </button>
+        <button class="select-channel-btn" type="button">
+          Paile-QR
+          <br />
+          <span class="font-normal">Balance:300 - 50K</span>
+        </button>
+        <button class="select-channel-btn" type="button">
+          Rspay-QR
+          <br />
+          <span class="font-normal">Balance:100 - 50K</span>
+        </button>
+        <button
+          class="select-channel-btn col-span-2 max-w-[calc(100%-0px)]"
+          type="button"
+        >
+          Umoney-QR
+          <br />
+          <span class="font-normal">Balance:100 - 3K</span>
+        </button>
+      </div>
+    </section>
+    <section aria-label="Deposit amount" class="mt-6 max-w-full">
+      <div
+        class="flex items-center gap-2 font-semibold text-white text-sm mb-3"
+      >
+        <i class="fas fa-wallet text-[#3AC3B1]"></i>
+        Deposit amount
+      </div>
+      <div class="grid grid-cols-3 gap-3">
+        <button
+          class="border border-[#3AC3B1] rounded-md py-2 text-[#3AC3B1] font-semibold text-lg"
+          type="button"
+        >
+          ₹ 100
+        </button>
+        <button
+          class="border border-[#3AC3B1] rounded-md py-2 text-[#3AC3B1] font-semibold text-lg"
+          type="button"
+        >
+          ₹ 500
+        </button>
+        <button
+          class="border border-[#3AC3B1] rounded-md py-2 text-[#3AC3B1] font-semibold text-lg"
+          type="button"
+        >
+          ₹ 1K
+        </button>
+        <button
+          class="border border-[#3AC3B1] rounded-md py-2 text-[#3AC3B1] font-semibold text-lg"
+          type="button"
+        >
+          ₹ 2K
+        </button>
+        <button
+          class="border border-[#3AC3B1] rounded-md py-2 text-[#3AC3B1] font-semibold text-lg"
+          type="button"
+        >
+          ₹ 5K
+        </button>
+        <button
+          class="border border-[#3AC3B1] rounded-md py-2 text-[#3AC3B1] font-semibold text-lg"
+          type="button"
+        >
+          ₹ 8K
+        </button>
+        <button
+          class="border border-[#3AC3B1] rounded-md py-2 text-[#3AC3B1] font-semibold text-lg"
+          type="button"
+        >
+          ₹ 10K
+        </button>
+        <button
+          class="border border-[#3AC3B1] rounded-md py-2 text-[#3AC3B1] font-semibold text-lg"
+          type="button"
+        >
+          ₹ 15K
+        </button>
+        <button
+          class="border border-[#3AC3B1] rounded-md py-2 text-[#3AC3B1] font-semibold text-lg"
+          type="button"
+        >
+          ₹ 20K
+        </button>
+        <button
+          class="border border-[#3AC3B1] rounded-md py-2 text-[#3AC3B1] font-semibold text-lg"
+          type="button"
+        >
+          ₹ 30K
+        </button>
+        <button
+          class="border border-[#3AC3B1] rounded-md py-2 text-[#3AC3B1] font-semibold text-lg"
+          type="button"
+        >
+          ₹ 40K
+        </button>
+        <button
+          class="border border-[#3AC3B1] rounded-md py-2 text-[#3AC3B1] font-semibold text-lg"
+          type="button"
+        >
+          ₹ 50K
+        </button>
+      </div>
+      <div
+        aria-label="Deposit amount input"
+        class="mt-4 flex items-center gap-3 bg-[#1E2149] rounded-full px-4 py-2 max-w-full"
+        role="group"
+      >
+        <span class="text-[#3AC3B1] font-extrabold text-xl select-none">₹</span>
+        <div class="border-r border-[#3AC3B1] h-6"></div>
+        <input
+          aria-label="Deposit amount input field"
+          class="bg-transparent flex-grow text-white placeholder:text-white/50 text-sm font-semibold outline-none"
+          placeholder="₹100.00 - ₹50,000.00"
+          readonly
+          type="text"
+          value="₹100.00 - ₹50,000.00"
+        />
+        <button
+          aria-label="Clear deposit amount"
+          class="text-white/50 hover:text-white focus:text-white"
+          type="button"
+        >
+          <i class="fas fa-times-circle"></i>
+        </button>
+      </div>
+    </section>
+    <section
+      aria-label="Recharge instructions"
+      class="mt-6 bg-[#0B1033] rounded-xl p-4 max-w-full"
+    >
+      <div
+        class="flex items-center gap-2 mb-3 font-semibold text-white text-sm"
+      >
+        <i class="fas fa-book text-[#3AC3B1]"></i>
+        Recharge instructions
+      </div>
+      <ul class="list-disc list-inside space-y-2 text-xs text-[#7C8DB5]">
+        <li>If the transfer time is up, please fill out the deposit form again.</li>
+        <li>
+          The transfer amount must match the order you created, otherwise the
+          money cannot be credited successfully.
+        </li>
+        <li>
+          If you transfer the wrong amount, our company will not accept the
+          deposit and will not credit your account.
+        </li>
+      </ul>
+    </section>
+  </main>
+  <footer
+    class="fixed bottom-0 left-0 max-w-md w-full bg-[#1E2149] border-t border-[#3AC3B1] px-4 py-3 flex items-center justify-between text-xs text-white "
+  >
+    <div>
+      <span class="text-[#7C8DB5]">Recharge Method:</span>
+      <span class="font-semibold text-white">WPay-QR</span>
+    </div>
+    <button
+      class="bg-[#3AC3B1] text-[#0B1033] rounded-md px-4 py-2 font-semibold disabled:opacity-50"
+      disabled
+      type="button"
+    >
+      Deposit
+    </button>
+  </footer>
+  </div>
+</body>
+</html>

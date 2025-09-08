@@ -1,0 +1,125 @@
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1" name="viewport" />
+    <title>Language Selection</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"
+      rel="stylesheet"
+    />
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Inter&display=swap");
+      body {
+        font-family: "Inter", sans-serif;
+      }
+      .hh {
+        height: 100vh;
+      }
+    </style>
+  </head>
+  <body class="bg-[#fff] min-h-screen text-[#E6E6FA]">
+    <div class="bg-[#0a0a2a] max-w-md mx-auto hh w-full pt-6 px-4">
+      <header class="flex items-center mb-6">
+        <button
+          aria-label="Go back"
+          class="text-[#E6E6FA] text-2xl leading-none"
+        >
+          <i
+            class="fas fa-arrow-left"
+            onclick="window.location.href='account.html'"
+          >
+          </i>
+        </button>
+        <h1 class="flex-1 text-center text-lg font-normal">Language</h1>
+        <div class="w-6"></div>
+      </header>
+      <ul class="space-y-4">
+        <li>
+          <button
+            aria-pressed="true"
+            class="w-full flex items-center justify-between bg-[#071B44] rounded-xl py-3 px-5"
+          >
+            <div class="flex items-center space-x-4">
+              <img
+                alt="USA flag with red and white stripes and white stars on blue background"
+                class="w-10 h-10 rounded-full object-cover"
+                decoding="async"
+                height="40"
+                loading="lazy"
+                src="https://storage.googleapis.com/a1aa/image/0ec72491-e969-4537-4c30-d228c2ad8839.jpg"
+                width="40"
+              />
+              <span class="text-lg font-normal text-[#E6E6FA]"> English </span>
+            </div>
+            <div
+              class="w-8 h-8 rounded-full bg-[#1DE9B6] flex items-center justify-center"
+            >
+              <i class="fas fa-check text-white text-lg"> </i>
+            </div>
+          </button>
+        </li>
+        <li class="border-b border-[#1A1A3A] pb-4">
+          <button
+            aria-pressed="false"
+            class="w-full flex items-center justify-between"
+          >
+            <div class="flex items-center space-x-4">
+              <img
+                alt="Indian flag with orange, white, and green horizontal stripes and blue Ashoka Chakra in center"
+                class="w-10 h-10 rounded-full object-cover"
+                decoding="async"
+                height="40"
+                loading="lazy"
+                src="https://storage.googleapis.com/a1aa/image/8b4d7564-ad70-42f3-6fef-b9832649ed5c.jpg"
+                width="40"
+              />
+              <span class="text-lg font-normal text-[#E6E6FA]"> हिंदी </span>
+            </div>
+            <div class="w-6 h-6 rounded-full border border-[#E6E6FA]"></div>
+          </button>
+        </li>
+        <li class="border-b border-[#1A1A3A] pb-4">
+          <button
+            aria-pressed="false"
+            class="w-full flex items-center justify-between"
+          >
+            <div class="flex items-center space-x-4">
+              <img
+                alt="Indian flag with orange, white, and green horizontal stripes and blue Ashoka Chakra in center"
+                class="w-10 h-10 rounded-full object-cover"
+                decoding="async"
+                height="40"
+                loading="lazy"
+                src="https://storage.googleapis.com/a1aa/image/8b4d7564-ad70-42f3-6fef-b9832649ed5c.jpg"
+                width="40"
+              />
+              <span class="text-lg font-normal text-[#E6E6FA]"> தமிழ் </span>
+            </div>
+            <div class="w-6 h-6 rounded-full border border-[#E6E6FA]"></div>
+          </button>
+        </li>
+        <li class="border-b border-[#1A1A3A] pb-4">
+          <button
+            aria-pressed="false"
+            class="w-full flex items-center justify-between"
+          >
+            <div class="flex items-center space-x-4">
+              <img
+                alt="Indian flag with orange, white, and green horizontal stripes and blue Ashoka Chakra in center"
+                class="w-10 h-10 rounded-full object-cover"
+                decoding="async"
+                height="40"
+                loading="lazy"
+                src="https://storage.googleapis.com/a1aa/image/8b4d7564-ad70-42f3-6fef-b9832649ed5c.jpg"
+                width="40"
+              />
+              <span class="text-lg font-normal text-[#E6E6FA]"> తెలుగు </span>
+            </div>
+            <div class="w-6 h-6 rounded-full border border-[#E6E6FA]"></div>
+          </button>
+        </li>
+      </ul>
+    </div>
+  </body>
+</html>

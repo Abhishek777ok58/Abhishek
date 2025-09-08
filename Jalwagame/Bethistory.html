@@ -1,0 +1,86 @@
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>
+   Bet history
+  </title>
+  <script src="https://cdn.tailwindcss.com">
+  </script>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" rel="stylesheet"/>
+  <style>
+   @import url('https://fonts.googleapis.com/css2?family=Inter&display=swap');
+    body {
+      font-family: 'Inter', sans-serif;
+    
+    }
+    .hh{
+          height: 100vh;
+    }
+    
+  </style>
+ </head>
+ <body class="bg-[#fff] text-[#C1C6E4] min-h-screen flex flex-col">
+    <div class="bg-[#0a0a2a] max-w-md mx-auto hh w-full">
+  <div class="p-5 hh">
+   <div class="flex items-center space-x-4 mb-6">
+    <button aria-label="Back" class="text-white text-2xl font-light">
+     <i class="fas fa-chevron-left" onclick="window.location.href='account.html'">
+     </i>
+    </button>
+    <h1 class="text-white text-xl font-normal flex-1 text-center mr-6">
+     Bet history
+    </h1>
+   </div>
+   <div class="flex space-x-3 mb-6 overflow-x-auto no-scrollbar">
+    <button class="flex flex-col items-center justify-center min-w-[110px] rounded-lg bg-gradient-to-b from-[#7CFDD1] to-[#5CF9C6] text-black py-4 px-3 shrink-0">
+     <i class="fas fa-basketball-ball text-2xl mb-2">
+     </i>
+     <span class="text-base font-normal">
+      Lottery
+     </span>
+    </button>
+    <button class="flex flex-col items-center justify-center min-w-[110px] rounded-lg bg-[#0B1A3A] text-[#7B8DB9] py-4 px-3 shrink-0">
+     <i class="fas fa-tv text-xl mb-2">
+     </i>
+     <span class="text-base font-normal">
+      Casino
+     </span>
+    </button>
+    <button class="flex flex-col items-center justify-center min-w-[110px] rounded-lg bg-[#0B1A3A] text-[#7B8DB9] py-4 px-3 shrink-0">
+     <i class="fas fa-basketball-ball text-xl mb-2">
+     </i>
+     <span class="text-base font-normal">
+      Fishing
+     </span>
+    </button>
+    <button class="flex flex-col items-center justify-center min-w-[110px] rounded-lg bg-[#0B1A3A] text-[#7B8DB9] py-4 px-3 shrink-0">
+     <i class="fas fa-running text-xl mb-2">
+     </i>
+     <span class="text-base font-normal">
+      Running
+     </span>
+    </button>
+   </div>
+   <div class="flex space-x-4 mb-10">
+    <button class="flex items-center justify-between bg-[#0B1A3A] rounded-lg text-[#7B8DB9] text-lg font-normal px-6 py-4 w-1/2">
+     Win Go
+     <i class="fas fa-chevron-down text-lg">
+     </i>
+    </button>
+    <button class="flex items-center justify-between bg-[#0B1A3A] rounded-lg text-[#7B8DB9] text-lg font-normal px-6 py-4 w-1/2">
+     Choose a date
+     <i class="fas fa-chevron-down text-lg">
+     </i>
+    </button>
+   </div>
+   <div class="flex flex-col items-center justify-center mt-20">
+    
+    <p class="text-[#7B8DB9] text-lg font-normal">
+     No data
+    </p>
+   </div>
+  </div>
+</div>
+ </body>
+</html>

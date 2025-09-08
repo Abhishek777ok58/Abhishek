@@ -1,0 +1,333 @@
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1" name="viewport" />
+    <title>Game statistics</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"
+      rel="stylesheet"
+    />
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap");
+      body {
+        font-family: "Inter", sans-serif;
+      }
+    </style>
+  </head>
+  <body class="bg-[#fff] min-h-screen flex justify-center items-start p-4">
+    <div class="w-full max-w-md bg-[#0a0a2a] mx-auto">
+      <header class="flex items-center text-white text-lg font-medium mb-4">
+        <button aria-label="Back" class="ml-4">
+          <i
+            class="fas fa-chevron-left"
+            onclick="window.location.href='account.html'"
+          >
+          </i>
+        </button>
+        <h1 class="mx-auto">Game statistics</h1>
+        <div class="w-6"></div>
+      </header>
+      <nav class="flex space-x-2 mb-6 px-1">
+        <button
+          class="bg-gradient-to-r from-[#5CF2B3] to-[#3BD9B1] text-[#0A1435] font-semibold rounded-full px-5 py-2 text-sm min-w-[72px] text-center"
+        >
+          Today
+        </button>
+        <button
+          class="bg-[#0A1435] text-[#3B4A7A] rounded-full px-5 py-2 text-sm min-w-[72px] text-center"
+        >
+          Yesterday
+        </button>
+        <button
+          class="bg-[#0A1435] text-[#3B4A7A] rounded-full px-5 py-2 text-sm min-w-[72px] text-center"
+        >
+          This week
+        </button>
+        <button
+          class="bg-[#0A1435] text-[#3B4A7A] rounded-full px-5 py-2 text-sm min-w-[72px] text-center"
+        >
+          This month
+        </button>
+      </nav>
+      <section
+        class="bg-[#07183B] rounded-xl p-6 mb-6 text-center text-[#7B8DB2]"
+      >
+        <p class="text-[#D98B2B] font-extrabold text-2xl mb-1">₹0.00</p>
+        <p class="text-base">Total bet</p>
+      </section>
+      <section class="bg-[#07183B] rounded-xl p-6 space-y-6 text-[#7B8DB2]">
+        <!-- lottery -->
+        <div>
+          <div class="flex items-center mb-3 space-x-3">
+            <img
+              alt="Lottery icon with number 8 ball in turquoise circle"
+              class="w-6 h-6"
+              height="24"
+              src="game/Lottery.webp"
+              width="24"
+            />
+            <h2 class="text-white font-bold text-lg">lottery</h2>
+          </div>
+          <ul class="space-y-1">
+            <li class="flex justify-between items-center">
+              <div class="flex items-center space-x-2">
+                <span
+                  class="w-4 h-4 rounded-full border-2 border-[#00D1C1] bg-[#0A1435]"
+                >
+                </span>
+                <span> Total bet </span>
+              </div>
+              <span class="text-white"> ₹0.00 </span>
+            </li>
+            <li class="flex justify-between items-center">
+              <div class="flex items-center space-x-2">
+                <span
+                  class="w-4 h-4 rounded-full border-2 border-[#3B4A7A] bg-[#0A1435]"
+                >
+                </span>
+                <span> Number of bets </span>
+              </div>
+              <span class="text-white"> 0 </span>
+            </li>
+            <li class="flex justify-between items-center">
+              <div class="flex items-center space-x-2">
+                <span
+                  class="w-4 h-4 rounded-full border-2 border-[#00D1C1] bg-[#0A1435]"
+                >
+                </span>
+                <span> Winning amount </span>
+              </div>
+              <span class="text-[#00D1C1] font-semibold"> ₹0.00 </span>
+            </li>
+          </ul>
+        </div>
+        <!-- video -->
+        <div>
+          <div class="flex items-center mb-3 space-x-3">
+            <img
+              alt="Video icon shaped like a TV in turquoise color"
+              class="w-6 h-6"
+              height="24"
+              src="game/RealPerson.webp"
+              width="24"
+            />
+            <h2 class="text-white font-bold text-lg">video</h2>
+          </div>
+          <ul class="space-y-1">
+            <li class="flex justify-between items-center">
+              <div class="flex items-center space-x-2">
+                <span
+                  class="w-4 h-4 rounded-full border-2 border-[#00D1C1] bg-[#0A1435]"
+                >
+                </span>
+                <span> Total bet </span>
+              </div>
+              <span class="text-white"> ₹0.00 </span>
+            </li>
+            <li class="flex justify-between items-center">
+              <div class="flex items-center space-x-2">
+                <span
+                  class="w-4 h-4 rounded-full border-2 border-[#3B4A7A] bg-[#0A1435]"
+                >
+                </span>
+                <span> Number of bets </span>
+              </div>
+              <span class="text-white"> 0 </span>
+            </li>
+            <li class="flex justify-between items-center">
+              <div class="flex items-center space-x-2">
+                <span
+                  class="w-4 h-4 rounded-full border-2 border-[#00D1C1] bg-[#0A1435]"
+                >
+                </span>
+                <span> Winning amount </span>
+              </div>
+              <span class="text-[#00D1C1] font-semibold"> ₹0.00 </span>
+            </li>
+          </ul>
+        </div>
+        <!-- slot -->
+        <div>
+          <div class="flex items-center mb-3 space-x-3">
+            <img
+              alt="Slot machine icon with 777 in turquoise color"
+              class="w-6 h-6"
+              height="24"
+              src="game/iconSlots.webp"
+              width="24"
+            />
+            <h2 class="text-white font-bold text-lg">Slot</h2>
+          </div>
+          <ul class="space-y-1">
+            <li class="flex justify-between items-center">
+              <div class="flex items-center space-x-2">
+                <span
+                  class="w-4 h-4 rounded-full border-2 border-[#00D1C1] bg-[#0A1435]"
+                >
+                </span>
+                <span> Total bet </span>
+              </div>
+              <span class="text-white"> ₹0.00 </span>
+            </li>
+            <li class="flex justify-between items-center">
+              <div class="flex items-center space-x-2">
+                <span
+                  class="w-4 h-4 rounded-full border-2 border-[#3B4A7A] bg-[#0A1435]"
+                >
+                </span>
+                <span> Number of bets </span>
+              </div>
+              <span class="text-white"> 0 </span>
+            </li>
+            <li class="flex justify-between items-center">
+              <div class="flex items-center space-x-2">
+                <span
+                  class="w-4 h-4 rounded-full border-2 border-[#00D1C1] bg-[#0A1435]"
+                >
+                </span>
+                <span> Winning amount </span>
+              </div>
+              <span class="text-[#00D1C1] font-semibold"> ₹0.00 </span>
+            </li>
+          </ul>
+        </div>
+        <!-- fish -->
+        <div>
+          <div class="flex items-center mb-3 space-x-3">
+            <img
+              alt="Fish icon in turquoise color"
+              class="w-6 h-6"
+              height="24"
+              src="game/iconFishing.webp"
+              width="24"
+            />
+            <h2 class="text-white font-bold text-lg">Fish</h2>
+          </div>
+          <ul class="space-y-1">
+            <li class="flex justify-between items-center">
+              <div class="flex items-center space-x-2">
+                <span
+                  class="w-4 h-4 rounded-full border-2 border-[#00D1C1] bg-[#0A1435]"
+                >
+                </span>
+                <span> Total bet </span>
+              </div>
+              <span class="text-white"> ₹0.00 </span>
+            </li>
+            <li class="flex justify-between items-center">
+              <div class="flex items-center space-x-2">
+                <span
+                  class="w-4 h-4 rounded-full border-2 border-[#3B4A7A] bg-[#0A1435]"
+                >
+                </span>
+                <span> Number of bets </span>
+              </div>
+              <span class="text-white"> 0 </span>
+            </li>
+            <li class="flex justify-between items-center">
+              <div class="flex items-center space-x-2">
+                <span
+                  class="w-4 h-4 rounded-full border-2 border-[#00D1C1] bg-[#0A1435]"
+                >
+                </span>
+                <span> Winning amount </span>
+              </div>
+              <span class="text-[#00D1C1] font-semibold"> ₹0.00 </span>
+            </li>
+          </ul>
+        </div>
+        <!-- sport -->
+        <div>
+          <div class="flex items-center mb-3 space-x-3">
+            <img
+              alt="Sport icon with hexagonal pattern in turquoise color"
+              class="w-6 h-6"
+              height="24"
+              src="game/iconSlots.webp"
+              width="24"
+            />
+            <h2 class="text-white font-bold text-lg">sport</h2>
+          </div>
+          <ul class="space-y-1">
+            <li class="flex justify-between items-center">
+              <div class="flex items-center space-x-2">
+                <span
+                  class="w-4 h-4 rounded-full border-2 border-[#00D1C1] bg-[#0A1435]"
+                >
+                </span>
+                <span> Total bet </span>
+              </div>
+              <span class="text-white"> ₹0.00 </span>
+            </li>
+            <li class="flex justify-between items-center">
+              <div class="flex items-center space-x-2">
+                <span
+                  class="w-4 h-4 rounded-full border-2 border-[#3B4A7A] bg-[#0A1435]"
+                >
+                </span>
+                <span> Number of bets </span>
+              </div>
+              <span class="text-white"> 0 </span>
+            </li>
+            <li class="flex justify-between items-center">
+              <div class="flex items-center space-x-2">
+                <span
+                  class="w-4 h-4 rounded-full border-2 border-[#00D1C1] bg-[#0A1435]"
+                >
+                </span>
+                <span> Winning amount </span>
+              </div>
+              <span class="text-[#00D1C1] font-semibold"> ₹0.00 </span>
+            </li>
+          </ul>
+        </div>
+        <!-- ChessCard -->
+        <div>
+          <div class="flex items-center mb-3 space-x-3">
+            <img
+              alt="Chess card icon with spade symbol in turquoise color"
+              class="w-6 h-6"
+              height="24"
+              src="game/iconChess.webp"
+              width="24"
+            />
+            <h2 class="text-white font-bold text-lg">ChessCard</h2>
+          </div>
+          <ul class="space-y-1">
+            <li class="flex justify-between items-center">
+              <div class="flex items-center space-x-2">
+                <span
+                  class="w-4 h-4 rounded-full border-2 border-[#00D1C1] bg-[#0A1435]"
+                >
+                </span>
+                <span> Total bet </span>
+              </div>
+              <span class="text-white"> ₹0.00 </span>
+            </li>
+            <li class="flex justify-between items-center">
+              <div class="flex items-center space-x-2">
+                <span
+                  class="w-4 h-4 rounded-full border-2 border-[#3B4A7A] bg-[#0A1435]"
+                >
+                </span>
+                <span> Number of bets </span>
+              </div>
+              <span class="text-white"> 0 </span>
+            </li>
+            <li class="flex justify-between items-center">
+              <div class="flex items-center space-x-2">
+                <span
+                  class="w-4 h-4 rounded-full border-2 border-[#00D1C1] bg-[#0A1435]"
+                >
+                </span>
+                <span> Winning amount </span>
+              </div>
+              <span class="text-[#00D1C1] font-semibold"> ₹0.00 </span>
+            </li>
+          </ul>
+        </div>
+      </section>
+    </div>
+  </body>
+</html>

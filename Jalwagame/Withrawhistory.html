@@ -1,0 +1,83 @@
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>
+   Deposit History
+  </title>
+  <script src="https://cdn.tailwindcss.com">
+  </script>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" rel="stylesheet"/>
+  <style>
+   @import url('https://fonts.googleapis.com/css2?family=Inter:wght@600&display=swap');
+    body {
+      font-family: 'Inter', sans-serif;
+    }
+    .hh{
+        height: 100vh;
+    }
+  </style>
+ </head>
+ <body class="bg-[#fff] min-h-screen flex flex-col">
+     <div class="bg-[#0a0a2a] max-w-md mx-auto hh w-full">
+  <div class="pt-6 px-4">
+   <div class="flex items-center space-x-4">
+    <button aria-label="Back" class="text-white text-2xl font-light">
+     <i class="fas fa-arrow-left" onclick="window.location.href='account.html'">
+     </i>
+    </button>
+    <h1 class="text-white text-xl font-semibold flex-1 text-center mr-6">
+     Withdraw history
+    </h1>
+   </div>
+   <div class="mt-6 flex space-x-3 overflow-x-auto pb-2">
+    <button class="flex items-center space-x-2 bg-gradient-to-b from-[#7CF2D9] to-[#3AC6B9] rounded-lg px-4 py-2 min-w-[80px] text-[#0B0A2A] font-semibold text-sm">
+     <i class="fas fa-th-large text-lg">
+     </i>
+     <span>
+      All
+     </span>
+    </button>
+    <button class="flex items-center space-x-2 bg-[#121B3D] rounded-lg px-4 py-2 min-w-[110px] text-[#5A6B9D] font-semibold text-sm">
+     <img alt="Innate UPI-QR code icon" class="w-5 h-5 object-contain" height="20" src="deposit/Ar.png" width="20"/>
+     <span>
+      AR-PAY
+     </span>
+    </button>
+    <button class="flex items-center space-x-2 bg-[#121B3D] rounded-lg px-4 py-2 min-w-[100px] text-[#5A6B9D] font-semibold text-sm">
+     <img alt="PAYTM logo with QR code" class="w-5 h-5 object-contain rounded-full" height="20" src="withraw/bank.png" width="20"/>
+     <span>
+     BANK
+     </span>
+    </button>
+    <button class="flex items-center space-x-2 bg-[#121B3D] rounded-lg px-4 py-2 min-w-[80px] text-[#5A6B9D] font-semibold text-sm">
+     <img alt="UPI QR code icon" class="w-5 h-5 object-contain" height="20" src="withraw/upi.png" width="20"/>
+     <span>Upi</span>
+    </button>
+   </div>
+   <div class="mt-6 flex flex-col sm:flex-row sm:space-x-4 space-y-4 sm:space-y-0">
+    <button aria-expanded="false" aria-haspopup="listbox" class="flex justify-between items-center bg-[#121B3D] rounded-lg px-4 py-3 w-full sm:w-1/2 text-[#5A6B9D] font-semibold text-base">
+     <span>
+      All
+     </span>
+     <i class="fas fa-chevron-down text-sm">
+     </i>
+    </button>
+    <button aria-expanded="false" aria-haspopup="listbox" class="flex justify-between items-center bg-[#121B3D] rounded-lg px-4 py-3 w-full sm:w-1/2 text-[#5A6B9D] font-semibold text-base">
+     <span>
+      Choose a date
+     </span>
+     <i class="fas fa-chevron-down text-sm">
+     </i>
+    </button>
+   </div>
+  </div>
+  <div class="flex-grow flex flex-col justify-center items-center px-4 mt-20">
+   
+   <p class="mt-6 text-[#5A6B9D] font-semibold text-lg">
+    No data
+   </p>
+  </div>
+  </div>
+ </body>
+</html>

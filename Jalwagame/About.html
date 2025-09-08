@@ -1,0 +1,84 @@
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1" name="viewport" />
+    <title>About us</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"
+      rel="stylesheet"
+    />
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Inter&display=swap");
+      body {
+        font-family: "Inter", sans-serif;
+      }
+      .hh{
+        height: 100vh;
+      }
+    </style>
+  </head>
+  <body class="bg-[#fff] text-white min-h-screen">
+    <div class="bg-[#0a0a2a] max-w-md mx-auto hh w-full">
+      <!-- Header -->
+      <header
+        class="flex items-center justify-center relative h-14 bg-[#0B0B2B] border-b border-[#1A1A3D]"
+      >
+        <button
+          aria-label="Back"
+          class="absolute left-4 top-1/2 -translate-y-1/2 text-white text-2xl"
+        >
+          <i class="fas fa-chevron-left"  onclick="window.location.href='account.html'"> </i>
+        </button>
+        <h1 class="text-white text-lg font-normal">About us</h1>
+      </header>
+      <!-- Image -->
+      <img
+        alt="3D blue tech dashboard illustration with magnifying glass and charts on a platform"
+        class="w-full object-cover"
+        height="200"
+        src="aboutBg-2e4b25ca.webp"
+        width="600"
+      />
+      <!-- List -->
+      <nav class="mt-6">
+        <ul>
+          <li
+            class="flex items-center justify-between border-b border-[#1A1A3D] py-4 px-5 cursor-pointer"
+          >
+            <div class="flex items-center space-x-4">
+              <img
+                alt="Icon with turquoise background and white lines representing confidentiality"
+                class="w-10 h-10 rounded-md"
+                height="40"
+                src="icon_feedback.png"
+                width="40"
+              />
+              <span class="text-white text-base font-normal">
+                Confidentiality Agreement
+              </span>
+            </div>
+            <i class="fas fa-chevron-right text-white text-lg"> </i>
+          </li>
+          <li
+            class="flex items-center justify-between border-b border-[#1A1A3D] py-4 px-5 cursor-pointer"
+          >
+            <div class="flex items-center space-x-4">
+              <img
+                alt="Icon with dark teal background and white bookmark shape representing risk disclosure"
+                class="w-10 h-10 rounded-md"
+                height="40"
+                src="https://storage.googleapis.com/a1aa/image/0e54b8ac-4419-4484-6823-3107b090d350.jpg"
+                width="40"
+              />
+              <span class="text-white text-base font-normal">
+                Risk Disclosure Agreement
+              </span>
+            </div>
+            <i class="fas fa-chevron-right text-white text-lg"> </i>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </body>
+</html>

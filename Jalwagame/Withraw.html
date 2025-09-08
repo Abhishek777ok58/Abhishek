@@ -1,0 +1,400 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Withdraw</title>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather&display=swap" rel="stylesheet" />
+  <style>
+  
+    body {
+     
+     background-color: #fff !important;
+     width: auto;
+    }
+    .hh{
+        background-color: #0a0a2a;
+        margin: 0;
+        color: #cbd5e1;
+        width: 100%;
+       
+    }
+    .container {
+      max-width: 400px;
+      margin: 0 auto;
+      padding: 16px;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 16px;
+    }
+    header button {
+      background: none;
+      border: none;
+      color: white;
+      font-size: 24px;
+      cursor: pointer;
+    }
+    header h1 {
+      font-weight: 600;
+      font-size: 20px;
+      color: white;
+      margin: 0;
+    }
+    header .history-btn {
+      background: none;
+      border: none;
+      color: #cbd5e1;
+      font-weight: 600;
+      font-size: 14px;
+      cursor: pointer;
+    }
+    .balance-card {
+      background-color: #7CF2C7;
+      border-radius: 16px;
+      padding: 0px 10px 0px 10px;
+      color: #0a1033;
+      margin-bottom: 16px;
+      position: relative;
+    }
+    .balance-card .top-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 4px;
+    }
+    .balance-card .top-row img {
+      width: 20px;
+      height: 20px;
+      user-select: none;
+    }
+    .balance-card .balance-amount {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 900;
+      font-size: 28px;
+    }
+    .balance-card .balance-amount button {
+      background: none;
+      border: none;
+      color: #0a1033;
+      font-size: 20px;
+      cursor: pointer;
+
+    }
+    .balance-card .bottom-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 32px;
+    }
+    .balance-card .bottom-row img {
+      width: 45px;
+      height: 40px;
+      user-select: none;
+    }
+    .balance-card .bottom-row .masked {
+      letter-spacing: 0.3em;
+      font-weight: 600;
+      font-size: 18px;
+    }
+    .arpay-info {
+      background-color: #0a1033;
+      border: 1px solid #14204a;
+      border-radius: 16px;
+      padding: 16px;
+      margin-bottom: 16px;
+    }
+    .arpay-info .header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+    .arpay-info .header img {
+      width: 30px;
+      height: 30px;
+      user-select: none;
+    }
+    .arpay-info .header h2 {
+      margin: 0;
+      font-weight: 600;
+      font-size: 18px;
+      color: white;
+    }
+    .arpay-info p {
+      font-size: 14px;
+      line-height: 1.5;
+      color: #9bb0d3;
+      margin: 0;
+    }
+    .payment-methods {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+    .payment-methods button {
+      flex: 1;
+      border-radius: 12px;
+      padding: 16px 0 12px 0;
+      font-weight: 600;
+      font-size: 14px;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      user-select: none;
+      border: 1px solid transparent;
+      background-color: #0a1033;
+      color: #4a5a7a;
+      transition: background-color 0.3s, color 0.3s;
+    }
+    .payment-methods button img {
+      margin-bottom: 8px;
+      user-select: none;
+      width: 30px;
+      height: 30px;
+    }
+    .payment-methods button.active {
+      background: linear-gradient(90deg, #6ef0d9 0%, #3bc9c1 100%);
+      color: #0a1033;
+      border-color: transparent;
+    }
+    .add-bank-account {
+      border: 1px solid #14204a;
+      border-radius: 16px;
+      padding: 48px 0;
+      margin-bottom: 8px;
+      text-align: center;
+      color: #4a5a7a;
+      font-size: 14px;
+      cursor: pointer;
+      user-select: none;
+    }
+    .add-bank-account i {
+      font-size: 28px;
+      border: 1px dashed #4a5a7a;
+      border-radius: 12px;
+      padding: 12px;
+      margin-bottom: 8px;
+      display: inline-block;
+      color: #4a5a7a;
+    }
+    .warning-text {
+      font-size: 12px;
+      color: #f87171;
+      margin-bottom: 16px;
+      text-align: center;
+    }
+    .amount-section {
+      background-color: #0a1033;
+      border: 1px solid #14204a;
+      border-radius: 16px;
+      padding: 16px;
+      margin-bottom: 16px;
+    }
+    .amount-input-wrapper {
+      display: flex;
+      align-items: center;
+      background-color: #0a1033;
+      border: 1px solid #14204a;
+      border-radius: 9999px;
+      padding: 8px 16px;
+      margin-bottom: 16px;
+    }
+    .amount-input-wrapper span {
+      color: #3bc9c1;
+      font-weight: 600;
+      font-size: 20px;
+      margin-right: 12px;
+      user-select: none;
+    }
+    .amount-input-wrapper input {
+      background: transparent;
+      border: none;
+      outline: none;
+      color: #cbd5e1;
+      font-size: 14px;
+      flex-grow: 1;
+      font-family: 'Merriweather', serif;
+    }
+    .withdrawable-info {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 12px;
+      color: #9bb0d3;
+      margin-bottom: 4px;
+    }
+    .withdrawable-info .balance {
+      font-weight: 600;
+      color: #f87171;
+    }
+    .withdrawable-info button {
+      background: none;
+      border: 1px solid #3bc9c1;
+      border-radius: 6px;
+      color: #3bc9c1;
+      font-weight: 600;
+      font-size: 12px;
+      padding: 2px 12px;
+      cursor: pointer;
+      user-select: none;
+    }
+    .withdrawal-received {
+      font-size: 14px;
+      font-weight: 600;
+      color: #fbbf24;
+      text-align: right;
+      margin-bottom: 16px;
+    }
+    .withdraw-btn {
+      width: 100%;
+      background: linear-gradient(90deg, #6ef0d9 0%, #3bc9c1 100%);
+      border-radius: 9999px;
+      padding: 12px 0;
+      font-weight: 600;
+      font-size: 16px;
+      color: #0a1033;
+      border: none;
+      cursor: pointer;
+      user-select: none;
+      margin-bottom: 16px;
+    }
+    .withdraw-info {
+      border: 1px solid #14204a;
+      border-radius: 16px;
+      padding: 16px;
+      font-size: 12px;
+      color: #9bb0d3;
+      line-height: 1.4;
+    }
+    .withdraw-info p {
+      margin: 8px 0;
+      display: flex;
+      align-items: flex-start;
+      gap: 6px;
+    }
+    .withdraw-info p span.bullet {
+      color: #3bc9c1;
+      font-weight: 700;
+      user-select: none;
+      line-height: 1.2;
+      margin-top: 2px;
+    }
+    .withdraw-info p span.highlight {
+      color: #f87171;
+      user-select: none;
+    }
+    @media (max-width: 440px) {
+      .container {
+        max-width: 100%;
+        padding: 12px;
+      }
+      header h1 {
+        font-size: 18px;
+      }
+      .balance-card .balance-amount {
+        font-size: 24px;
+      }
+      .arpay-info p {
+        font-size: 13px;
+      }
+      .payment-methods button {
+        font-size: 13px;
+        padding: 12px 0 10px 0;
+      }
+      .amount-input-wrapper span {
+        font-size: 18px;
+      }
+      .withdraw-btn {
+        font-size: 14px;
+      }
+     .balance-amount{
+        font-family: 'Font Awesome 5 Free';
+        font-weight: bold;
+     }
+    }
+  </style>
+</head>
+<body>
+<div class="">
+  <div class="container hh"  role="main">
+    <header>
+      <button aria-label="Go back"><i class="fas fa-arrow-left" onclick="window.location.href='account.html'"></i></button>
+      <h1>Withdraw</h1>
+      <button class="history-btn">Withdrawal history</button>
+    </header>
+
+    <section class="balance-card" aria-label="Available balance card">
+      <div class="top-row">
+        <img src="deposit/balance-b2c8faab.webp" alt="Folder icon representing available balance" draggable="false" />
+        <p>Available balance</p>
+      </div>
+      <div class="balance-amount">
+        <span>₹0.00</span>
+        <button aria-label="Refresh balance"><i class="fas fa-sync-alt"></i></button>
+      </div>
+      <div class="bottom-row">
+        <img src="deposit/sim.png" alt="Credit card chip icon" draggable="false" />
+        <p class="masked">****&nbsp;&nbsp;&nbsp;****</p>
+      </div>
+    </section>
+
+    <section class="arpay-info" aria-label="ARPay information">
+      <div class="header">
+        <img src="https://placehold.co/30x30/FFCC00/000000?text=A" alt="Yellow ARPay logo" draggable="false" />
+        <h2>ARPay</h2>
+      </div>
+      <p>1.Bind your UPI in ARB Wallet and earn 1% ARB coins after each successful sale. 2.Enjoy 2% up to 5% BONUS just for BUY ARB Coins from AR Wallet. Start now! 3.The fastest selling speed is achieved when selling a single order amount between 100 and 2000.</p>
+    </section>
+
+    <section class="payment-methods" role="tablist" aria-label="Payment methods">
+      <button class="active" role="tab" aria-selected="true" tabindex="0" aria-controls="bankcard-panel" id="bankcard-tab">
+        <img src="withraw/bank.png" alt="Blue bank card icon" draggable="false" />
+        BANK CARD
+      </button>
+      <button role="tab" aria-selected="false" tabindex="-1" aria-controls="upi-panel" id="upi-tab">
+        <img src="withraw/upi.png" alt="UPI logo icon" draggable="false" />
+        UPI
+      </button>
+      <button role="tab" aria-selected="false" tabindex="-1" aria-controls="usdt-panel" id="usdt-tab">
+        <img src="deposit/usdt.png" alt="USDT logo icon" draggable="false" />
+        USDT
+      </button>
+    </section>
+
+    <section class="add-bank-account" role="button" tabindex="0" aria-label="Add a bank account number">
+      <i class="fas fa-plus"></i>
+      Add a bank account number
+    </section>
+
+    <p class="warning-text">Need to add beneficiary information to be able to withdraw money</p>
+
+    <section class="amount-section" aria-label="Withdrawal amount input and info">
+      <div class="amount-input-wrapper">
+        <span>₹</span>
+        <input type="text" placeholder="Please enter the amount" aria-label="Please enter the amount" />
+      </div>
+      <div class="withdrawable-info">
+        <p>Withdrawable balance <span class="balance">₹0.00</span></p>
+        <button type="button">All</button>
+      </div>
+      
+      <button class="withdraw-btn" type="button">Withdraw</button>
+      <div class="withdraw-info" aria-label="Withdrawal information">
+        <p><span class="bullet">◆</span> Need to bet <span class="highlight">₹0.00</span> to be able to withdraw</p>
+        <p><span class="bullet">◆</span> Withdraw time <span class="highlight">00:00-23:59</span></p>
+        <p><span class="bullet">◆</span> Inday Remaining Withdrawal Times <span class="highlight">3</span></p>
+        <p><span class="bullet">◆</span> Withdrawal amount range <span class="highlight">₹110.00-₹100,000.00</span></p>
+        <p><span class="bullet">◆</span> Please confirm your beneficial account information before withdrawing. If your information is incorrect, our company will not be liable for the amount of loss</p>
+        <p><span class="bullet">◆</span> If your beneficial information is incorrect, please contact customer service</p>
+      </div>
+    </section>
+  </div>
+  </div>
+</body>
+</html>
